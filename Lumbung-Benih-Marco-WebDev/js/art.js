@@ -1,4 +1,4 @@
-/* ===== Gambar tanaman (SVG) ===== */
+/* ===== Gambar tanaman ===== */
 const SOIL = '<ellipse cx="60" cy="134" rx="34" ry="5" fill="rgba(70,45,20,.32)"/>';
 function artLeaf(c,a){
   const L=(ang,col,len)=>`<g transform="translate(60 132) rotate(${ang})"><path d="M0 0C-${len*.28} -${len*.25} -${len*.26} -${len*.75} 0 -${len}C${len*.26} -${len*.75} ${len*.28} -${len*.25} 0 0Z" fill="${col}"/><path d="M0 -6L0 -${len-10}" stroke="rgba(0,0,0,.16)" stroke-width="2" fill="none"/></g>`;
