@@ -1,7 +1,7 @@
-/* ===== Pengaturan toko: ganti sesuai kebutuhan ===== */
-const WA_NUMBER = '6281200000000'; // nomor WhatsApp tanpa tanda + atau 0 di depan
+/* ===== Data toko ===== */
+const WA_NUMBER = '6281200000000'; 
 const SHOP = 'Lumbung Benih';
-const CONTACT = {wa:'0812-0000-0000', ig:'@lumbungbenih', city:'Jakarta, Indonesia'};
+const CONTACT = {wa:'0812-0000-0000', ig:'@lumbungbenih', city:'Jakarta Pusat, Indonesia'};
 
 const CATS = {
   daun:  {label:'Sayur daun',     tone:'#CDE8B0', ink:'#2C5F2E'},
