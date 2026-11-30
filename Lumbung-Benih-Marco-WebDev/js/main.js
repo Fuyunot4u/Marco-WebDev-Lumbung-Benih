@@ -1,4 +1,4 @@
-/* Titik awal: pasang semua komponen, lalu tangani klik */
+/* main */
 document.addEventListener('click', e => {
   const t = e.target.closest('button,a,dialog'); if(!t) return;
   if(t.matches('dialog') && e.target === t){ t.close(); return; }
