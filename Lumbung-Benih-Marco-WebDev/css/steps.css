@@ -1,0 +1,6 @@
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;counter-reset:s}
+.step{counter-increment:s;padding:20px;border-radius:16px;background:var(--paper);border:1px solid var(--line)}
+.step::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--seed);font:800 1.1rem var(--display);margin-bottom:12px}
+.step h3{font-size:1.2rem;font-weight:800;margin-bottom:6px}
+.step p{color:var(--muted)}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumbung Benih</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Gaya: urutan file penting, jangan diubah -->
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/categories.css">
+<link rel="stylesheet" href="css/packet.css">
+<link rel="stylesheet" href="css/catalog.css">
+<link rel="stylesheet" href="css/stages.css">
+<link rel="stylesheet" href="css/steps.css">
+<link rel="stylesheet" href="css/about.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/dialogs.css">
+</head>
+<body>
+
+<!-- Kerangka halaman: isinya diisi oleh komponen di js/components/ -->
+<header class="site" id="site-header"></header>
+
+<main id="page-home"></main>
+<main id="page-catalog" hidden></main>
+<main id="page-about" hidden></main>
+
+<footer id="site-footer"></footer>
+
+<dialog id="detail" aria-label="Detail biji"></dialog>
+<dialog id="cart" class="drawer" aria-label="Daftar pesan"></dialog>
+
+<!-- Skrip: urutan file penting, data dan fungsi dasar dulu, komponen, lalu main.js -->
+<script src="js/data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/state.js"></script>
+<script src="js/components/packet.js"></script>
+<script src="js/components/header.js"></script>
+<script src="js/components/footer.js"></script>
+<script src="js/components/hero.js"></script>
+<script src="js/components/categories.js"></script>
+<script src="js/components/fastest.js"></script>
+<script src="js/components/stages.js"></script>
+<script src="js/components/steps.js"></script>
+<script src="js/components/home.js"></script>
+<script src="js/components/catalog.js"></script>
+<script src="js/components/about.js"></script>
+<script src="js/components/detail.js"></script>
+<script src="js/components/cart.js"></script>
+<script src="js/router.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+/* about */
+.prose{max-width:42em}
+.prose p+p{margin-top:14px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
+.faq details{border-top:1px solid var(--line);padding:14px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";font-weight:700;color:var(--leaf)}
+.faq details[open] summary::after{content:"\2212"}
+.faq p{margin-top:8px;color:var(--muted)}
+.guide{display:grid;gap:12px;padding:0;margin:0;list-style:none;counter-reset:g}
+.guide li{counter-increment:g;display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px}
+.guide li::before{content:counter(g);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--leaf);color:#fff;font:800 1rem var(--display)}
+.guide b{display:block}
+.guide span{color:var(--muted)}

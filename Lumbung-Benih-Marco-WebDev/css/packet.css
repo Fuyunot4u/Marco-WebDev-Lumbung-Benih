@@ -1,0 +1,28 @@
+/* seed packet card */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:26px 20px}
+.packet{position:relative;display:block;filter:drop-shadow(0 6px 10px rgba(27,42,33,.14));transition:transform .2s;color:var(--ink);text-decoration:none}
+.packet:has(:focus-visible){outline:3px solid var(--focus);outline-offset:4px;border-radius:10px}
+.grid .packet:hover{transform:translateY(-4px)}
+.packet-in{--t:6px;display:flex;flex-direction:column;height:100%;background:var(--paper);border-radius:0 0 12px 12px;
+  -webkit-mask:linear-gradient(#000 0 0) 0 100%/100% calc(100% - var(--t)) no-repeat,conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) 0 0/12px var(--t) repeat-x;
+  mask:linear-gradient(#000 0 0) 0 100%/100% calc(100% - var(--t)) no-repeat,conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) 0 0/12px var(--t) repeat-x}
+.packet-open{all:unset;box-sizing:border-box;display:block;cursor:pointer;flex:1;padding:0 0 4px}
+.packet-open:focus-visible{outline:none}
+.band{position:relative;display:block;aspect-ratio:6/5;background:var(--tone);padding-top:6px}
+.band svg{position:absolute;inset:26px 0 0;width:100%;height:calc(100% - 26px)}
+.chip{position:absolute;top:14px;left:10px;z-index:1;padding:2px 9px;border-radius:999px;background:var(--paper);color:var(--tink);font:700 .72rem/1.5 var(--body);letter-spacing:.02em}
+.chip.r{left:auto;right:10px}
+.pname{display:block;margin:12px 14px 0;font:800 1.2rem/1.15 var(--display);letter-spacing:-.01em}
+.latin{display:block;margin:2px 14px 8px;font-size:.82rem;font-style:italic;color:var(--muted)}
+.fact{display:flex;justify-content:space-between;gap:8px;margin:0 14px;padding:5px 0;border-top:1px dashed var(--line);font-size:.82rem}
+.fact span{color:var(--muted)}
+.fact b{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px 14px;border-top:1px solid var(--line)}
+.price{font:800 1.1rem var(--display);font-variant-numeric:tabular-nums}
+.add{padding:8px 14px;border-radius:999px;border:0;background:var(--seed);color:var(--ink);font:700 .88rem var(--body);cursor:pointer}
+.add:hover{background:#F3C95E}
+.add.done{background:var(--leaf);color:#fff}
+.mini .pname{font-size:1.02rem;margin-top:10px}
+.mini .foot{border:0;padding:0 14px 14px}
+.mini .price{font-size:.95rem}
+.mini .band{aspect-ratio:1/1}

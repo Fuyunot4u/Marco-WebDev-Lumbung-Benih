@@ -1,0 +1,36 @@
+/* Dasar: warna, font, reset, tombol, util */
+:root{
+  /* Layout idea: sticky bar, hero with fanned seed packets, catalog cards shaped like crimped seed packets. Single light theme by choice. */
+  --bg:#EDF1E8;
+  --paper:#FBFCF8;
+  --ink:#1B2A21;
+  --muted:#56655B;
+  --leaf:#1F6B43;
+  --leaf-deep:#123F2A;
+  --seed:#E9B63B;
+  --line:#D3DCCA;
+  --focus:#0B5CD5;
+  --display:'Bricolage Grotesque','Trebuchet MS',system-ui,sans-serif;
+  --body:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{color-scheme:light;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 var(--body);-webkit-text-size-adjust:100%}
+a{color:inherit}
+img,svg{max-width:100%}
+h1,h2,h3{font-family:var(--display);line-height:1.08;letter-spacing:-.015em;margin:0;text-wrap:balance}
+p{margin:0}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:20px}
+[hidden]{display:none!important}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:999px;border:2px solid var(--leaf);background:var(--leaf);color:#fff;font:700 1rem var(--body);text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--leaf-deep);border-color:var(--leaf-deep)}
+.btn.ghost{background:transparent;color:var(--leaf)}
+.btn.ghost:hover{background:var(--leaf);color:#fff}
+.btn.small{padding:8px 16px;font-size:.9rem}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

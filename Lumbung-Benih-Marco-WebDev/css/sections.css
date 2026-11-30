@@ -1,0 +1,6 @@
+/* sections */
+.sec{padding:48px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.sec-head h2{font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800}
+.sec-head p{color:var(--muted);max-width:36em;margin-top:6px}
+.band-alt{background:var(--paper);border-block:1px solid var(--line)}

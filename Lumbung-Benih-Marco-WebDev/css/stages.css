@@ -1,0 +1,6 @@
+/* germination strip */
+.stages{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.stage{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 10px;text-align:center}
+.stage svg{width:100%;max-width:96px;height:auto}
+.stage b{display:block;font:800 1rem var(--display);margin-top:4px}
+.stage small{display:block;color:var(--muted);font-size:.82rem;line-height:1.35}
