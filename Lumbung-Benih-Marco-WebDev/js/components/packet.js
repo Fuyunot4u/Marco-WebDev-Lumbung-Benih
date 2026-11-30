@@ -1,4 +1,4 @@
-/* Komponen: kartu biji berbentuk bungkus (versi lengkap dan versi mini untuk hero) */
+/* Komponen: kartu biji berbentuk cover */
 function packet(p){
   return `<article class="packet" style="${toneVars(p)}"><div class="packet-in">
     <button class="packet-open" type="button" data-open="${p.id}" aria-label="Lihat detail ${p.name}">
