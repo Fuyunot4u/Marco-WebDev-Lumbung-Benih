@@ -1,7 +1,3 @@
-# Lumbung Benih
-
-Website katalog toko biji tanaman. Situs statis: HTML, CSS, dan JavaScript biasa, tanpa proses build.
-
 ## Struktur
 
 ```
@@ -27,19 +23,3 @@ js/
   router.js           perpindahan halaman (#home, #catalog, #about)
   main.js             titik awal dan penanganan klik
 ```
-
-## Yang biasanya diubah
-
-- Nama toko, nomor WhatsApp, kontak: `js/data.js`
-- Harga dan data tanam: `js/data.js` (array `P`)
-- Warna: bagian `:root` di `css/base.css`
-- Teks Home: `js/components/hero.js`, `steps.js`, dan lainnya
-- Teks Tentang: `js/components/about.js`
-
-## Menjalankan
-
-Buka `index.html` di browser. Tidak perlu install apa pun.
-
-## Deploy ke Netlify
-
-Hubungkan repository GitHub ke Netlify. Build command dikosongkan, Publish directory diisi `.` (satu titik).
